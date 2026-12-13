@@ -10,7 +10,7 @@ class RetroAudioEngine {
   constructor() {
     // Check saved mute preference
     try {
-      this.isMuted = localStorage.getItem('dino_muted') === 'true';
+      this.isMuted = (localStorage.getItem('wasteland_muted') ?? localStorage.getItem('dino_muted')) === 'true';
     } catch {
       this.isMuted = false;
     }
@@ -31,7 +31,7 @@ class RetroAudioEngine {
   public toggleMute(): boolean {
     this.isMuted = !this.isMuted;
     try {
-      localStorage.setItem('dino_muted', String(this.isMuted));
+      localStorage.setItem('wasteland_muted', String(this.isMuted));
     } catch {
       // ignore
     }

@@ -1,6 +1,5 @@
 {
-  "name": "Retro Dino Runner",
-  "description": "經典像素無盡跑酷遊戲，具備隨時間加速、仙人掌與飛鳥障礙、Web Audio 8-bit 音效、觸控支援與最高紀錄儲存。",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "荒原恐跑 Wasteland Dash",
+  "description": "原創橫向跑酷：跳躍、閃避障礙與飛行敵人，速度逐漸加快並記錄最高分。",
+  "requestFramePermissions": []
 }

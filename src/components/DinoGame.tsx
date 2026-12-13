@@ -73,7 +73,7 @@ export const DinoGame: React.FC = () => {
 
     // Load High Score from localStorage
     try {
-      const saved = localStorage.getItem('dino_hi_score');
+      const saved = (localStorage.getItem('wasteland_hi_score') ?? localStorage.getItem('dino_hi_score'));
       if (saved) {
         const val = parseInt(saved, 10) || 0;
         gameStateRef.current.highScore = val;
@@ -427,7 +427,7 @@ export const DinoGame: React.FC = () => {
               state.highScore = newHi;
               setHighScoreDisplay(String(newHi).padStart(5, '0'));
               try {
-                localStorage.setItem('dino_hi_score', String(newHi));
+                localStorage.setItem('wasteland_hi_score', String(newHi));
               } catch {
                 // ignore
               }
@@ -525,7 +525,7 @@ export const DinoGame: React.FC = () => {
         <div className="flex items-center space-x-2">
           <span className="inline-block w-3 h-3 bg-neutral-700 dark:bg-neutral-300 rounded-xs" />
           <h1 className="text-sm md:text-base font-bold tracking-wider font-mono uppercase text-neutral-800 dark:text-neutral-200">
-            Retro Dino Runner
+            Wasteland Dash
           </h1>
         </div>
 
